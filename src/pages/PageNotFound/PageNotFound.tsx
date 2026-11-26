@@ -1,3 +1,5 @@
+import style from './style.module.css';
+
 export function PageNotFound() {
-  return <>404 - Page Not Found</>;
+  return <div className={style.mainContainer}>404 - Page Not Found</div>;
 }
